@@ -1,0 +1,6 @@
+javascript:(async function() {   const scriptUrl = 'https://raw.githubusercontent.com/DeroXP/gfy/main/custom.js';   try {     const response = await fetch(scriptUrl);     if (!response.ok) {       throw new Error(`Failed to fetch script from ${scriptUrl}`);     }     const scriptText = await response.text();     if (scriptText.trim()) {       try {         eval(scriptText);       } catch (executionError) {         console.error('Execution error:', executionError.message);       }     } else {       throw new Error('Fetched script is empty');     }   } catch (error) {     console.error('Error:', error.message);   } })();
+copy the code
+go to bookmarks and press add page
+name it whatever and add the code to the URL
+now just click on the bookmark and you know have the untrackable ai
+credit to @DeroXP for this.
